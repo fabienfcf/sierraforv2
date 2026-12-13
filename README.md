@@ -4,6 +4,8 @@
 
 Modelo de simulación forestal de dinámica poblacional (crecimiento, reclutamiento y mortalidad) para bosques de pino-encino de zonas montañosas del noreste de México. Diseñado para la elaboración de Programas de Manejo Forestal conforme a la **NOM-152-SEMARNAT-2023**.
 
+Elaborado en la **Facultad de Ciencias Forestales (FCF) de la Universidad Autónoma de Nuevo León (UANL)**, Linares, Nuevo León, México.
+
 ---
 
 ## Descripción
@@ -190,7 +192,8 @@ Desarrollado para el ejido **Las Alazanas**, municipio de Iturbide, Nuevo León,
 ## Autor
 
 **Dr. Fabien Charbonnier**  
-Facultad de Ciencias Forestales — Universidad Autónoma de Nuevo León (UANL)  
+Facultad de Ciencias Forestales, Universidad Autónoma de Nuevo León (FCF-UANL)  
+Linares, Nuevo León, México  
 fabien.charbonnierx@uanl.edu.mx
 
 ## Licencia
