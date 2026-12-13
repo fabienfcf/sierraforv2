@@ -19,3 +19,6 @@ Fotos_sitios/
 *.pdf
 *.png
 *.log
+
+# Inventario de campo (datos del ejido, no publicar)
+inventario_forestal.xlsx

@@ -72,7 +72,7 @@ sierraforv2/
 ├── opcional/          # Módulos opcionales
 │   └── 23_Main_incendio.R          # Riesgo de incendio (combustibles)
 │
-└── inventario_forestal.xlsx        # Datos de ejemplo (58 sitios, UMM Las Alazanas)
+└── inventario_forestal.xlsx        # Inventario de campo (no incluido en el repositorio)
 ```
 
 ## Requisitos
@@ -109,7 +109,7 @@ FASES <- list(
 
 ## Datos de entrada
 
-El inventario forestal se provee en `inventario_forestal.xlsx` con la estructura de campo:
+El inventario forestal se provee en `inventario_forestal.xlsx`, en la raíz del proyecto. El inventario de Las Alazanas no se publica en este repositorio porque contiene la ubicación de los sitios de muestreo y otros datos del ejido. Cada usuario debe colocar su propio archivo con la estructura de campo:
 
 | Campo | Descripción |
 |-------|-------------|
